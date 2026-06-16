@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Doller to ruppes conversion</h1>
+    <label for="">doller</label>
+    <input id="num1" type="text">
+    <br><br>
+    <button onclick="sub()">calculate</button>
+    <h1>Output</h1>
+    <h1 id="output">     </h1>
+    <Script>
+        function sub()
+        {
+          let num1=parseInt(document.getElementById("num1").value);
+          let res=num1*95;
+
+        document.getElementById("output").innerHTML=" value in ruppes: "+res;
+        }
+    </Script>
+</body>
+</html>
